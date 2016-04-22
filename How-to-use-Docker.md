@@ -3,7 +3,7 @@
 - Thường được tạo sẵn các môi trường này, và upload lên mạng để có thể lấy về dùng, và mấy cái này gọi là các Images.
 
 # Docker khác máy ảo ra sao?
-> Máy ảo
+> ## Máy ảo
 
 ![virtualmachine_image](https://4.bp.blogspot.com/-LAeYmjceju4/VnZXDlR9hNI/AAAAAAAAMGk/be31bdghXhM/s1600/what-is-docker-diagram.png)
 
