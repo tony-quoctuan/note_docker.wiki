@@ -60,6 +60,6 @@ docker run -v <thư mục trên máy tính>:<thư mục trong container> -it <im
 
 Ý nghĩa của câu lệnh trên:
 - docker run: lệnh tạo một container cho Docker
-- Tham số -v <thư mục trên máy tính>:<thư mục trong container>: để liên kết thư mục ở máy tính hiện tại, vào thư mục của container.
+- Tham số `-v <thư mục trên máy tính>:<thư mục trong container>`: để liên kết thư mục ở máy tính hiện tại, vào thư mục của container.
 - Tham số -it <image name>: Để chỉ định images cần tạo và tự động chạy
 - Lệnh /bin/bash sau khi khởi tạo xong, nhờ đó chúng ta sẽ truy cập được vào chế độ dòng lệnh của container và quản lý nó giống như một máy tính thông thường
