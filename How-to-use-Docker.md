@@ -59,7 +59,42 @@ docker run -v <thư mục trên máy tính>:<thư mục trong container> -it <im
 ```
 
 Ý nghĩa của câu lệnh trên:
-- docker run: lệnh tạo một container cho Docker
+- `docker run`: lệnh tạo một container cho Docker
 - Tham số `-v <thư mục trên máy tính>:<thư mục trong container>`: để liên kết thư mục ở máy tính hiện tại, vào thư mục của container.
-- Tham số -it <image name>: Để chỉ định images cần tạo và tự động chạy
-- Lệnh /bin/bash sau khi khởi tạo xong, nhờ đó chúng ta sẽ truy cập được vào chế độ dòng lệnh của container và quản lý nó giống như một máy tính thông thường
+- Tham số `-it <image name>`: Để chỉ định images cần tạo và tự động chạy
+- Lệnh `/bin/bash` sau khi khởi tạo xong, nhờ đó chúng ta sẽ truy cập được vào chế độ dòng lệnh của container và quản lý nó giống như một máy tính thông thường
+
+> Liệt kê các images hiện có
+
+```ruby
+docker images
+```
+
+Trong kết quả trả về của lệnh này, chúng ta lưu ý các thông số:
+- TAG: là tên của image, ví dụ scubism/docker-micro 
+- IMAGE ID: là ID của image lưu trong hệ thống, ví dụ 91e54dfb1179
+
+> Liệt kê các container đang chạy
+
+```ruby
+docker ps
+docker ps -a # liệt kê các container đã tắt
+```
+> Khởi động và truy cập lại vào một container đã tắt
+
+```ruby
+docker start <ID hoặc NAME>
+docker exec -it <ID hoặc NAME> /bin/bash 
+```
+
+> Xoá một container
+
+```ruby
+docker rm <ID hoặc NAME>
+```
+
+Nếu container đang chạy, có thể xoá nhưng phải thêm tham số `-f` vào sau rm để force remove:
+
+```ruby
+docker rm -f <ID hoặc NAME>
+```
