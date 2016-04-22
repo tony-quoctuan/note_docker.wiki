@@ -51,3 +51,9 @@
 ```ruby
 docker pull <image name>
 ```
+
+> Tạo một container từ image có sẵn
+
+```ruby
+docker run -v <thư mục trên máy tính>:<thư mục trong container> -it <image name> /bin/bash
+```
