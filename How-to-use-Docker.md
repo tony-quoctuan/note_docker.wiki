@@ -98,3 +98,11 @@ Nếu container đang chạy, có thể xoá nhưng phải thêm tham số `-f` 
 ```ruby
 docker rm -f <ID hoặc NAME>
 ```
+
+> Xoá một image
+
+```ruby
+docker rmi <ID hoặc NAME>
+# or
+docker rmi -f <ID hoặc NAME>
+```
